@@ -280,3 +280,13 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-
 /* ---------- Reveal ---------- */
 .reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.55s ease, transform 0.55s ease; }
 .reveal.in { opacity: 1; transform: none; }
+
+/* ---------- Money guide (/moneyban) ---------- */
+.moneyban { padding: 3rem 0 4rem; }
+.moneyban img { display: block; border-radius: 21px; margin-bottom: 1.25rem; }
+.moneyban h1 { font-family: var(--serif); font-size: clamp(2.4rem, 7vw, 3.4rem); font-weight: 400; line-height: 1.08; margin-bottom: 0.9rem; }
+.moneyban p { font-size: 1.2rem; max-width: 34ch; }
+.mb-choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.75rem; margin: 1.6rem 0; }
+.mb-choices a { display: flex; align-items: center; justify-content: center; min-height: 64px; padding: 0.75rem 1rem; border-radius: 10px; background: var(--blue-deep); color: #fff; font-size: 1.25rem; font-weight: 600; text-decoration: none; }
+.mb-choices a:hover { background: var(--ink); }
+.moneyban .mb-note { font-size: 1rem; color: var(--ink-soft); max-width: 60ch; margin-top: 0.75rem; }
